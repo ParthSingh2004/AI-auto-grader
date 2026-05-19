@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-multipart
+sentence-transformers
+scikit-learn
+numpy
+pymupdf
+python-docx
+regex
+python-jose
+passlib[bcrypt]

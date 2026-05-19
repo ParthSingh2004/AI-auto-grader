@@ -1,0 +1,7 @@
+PS G:\Capstone> cd .\ai-auto-grader\backend
+PS G:\Capstone\ai-auto-grader\backend> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+PS G:\Capstone\ai-auto-grader\backend> venv\Scripts\activate
+
+
+Run server 
+uvicorn app.main:app --reload
